@@ -3,7 +3,7 @@
 [1.11.15](https://github.com/lmsgit/lms/archive/LMS_011115.zip)  
 [1.11.14](https://github.com/lmsgit/lms/archive/LMS_011114.zip)  
 
-**Development version in Debian packages**
+**Development version in Debian packages (build daily)**
 
 `echo "deb http://apt.ramocki.pl/ unstable/" > /etc/apt/sources.list.d/lms.list `
 `wget -O - -q http://apt.ramocki.pl/pub.gpg.key |apt-key add -`
