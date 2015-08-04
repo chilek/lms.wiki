@@ -14,7 +14,7 @@ Każdy uczestnik za opłatą miesięczną w wysokości 200 zł netto uzyskuje do
 
 [wtyczka: obsługa platformy IPTV Jambox](https://github.com/chilek/lms-plus/tree/jambox)
 
-[wtyczka: obsługa platformy Nettelekom (w przygotowaniu)]()
+[wtyczka: obsługa platformy Nettelekom (w przygotowaniu)](https://github.com/chilek/lms-plus/tree/nettelekom)
 
 [kreator umów oparty o schematy promocyjne](https://github.com/chilek/lms-plus/tree/contract-promo)
 
