@@ -1,3 +1,4 @@
+## Warunki uczestnictwa w projekcie LMS Plus
 ## Spis gałęzi repozytorium projektu LMS Plus
 
 [gałąź główna (klon publicznie dostępnej gałęzi master)](https://github.com/chilek/lms-plus/tree/master)
