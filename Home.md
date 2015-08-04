@@ -1,3 +1,5 @@
+# Informacje o projekcie LMS Plus #
+
 **Latest versions**
 
 [1.11.17](https://github.com/lmsgit/lms/archive/LMS_011117.zip)  
