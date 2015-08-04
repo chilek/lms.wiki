@@ -1,1 +1,0 @@
-(c) 2015 by Tomasz Chiliński
