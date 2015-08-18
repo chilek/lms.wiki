@@ -29,4 +29,4 @@ jakość obsługi. Zapraszamy do dołączenia do projektu LMS Plus - [biuro@chil
 
 Uwaga! Dziennik/archiwum transakcji został już zintegrowany z publicznie dostępną gałęzią LMS.
 
-**Aktualnie w przygotowaniu** - skrypt odpowiedzialny za wysyłanie lokalizacji abonentów do służb alarmowych w ramach projektu PLICBD2.
+**Aktualnie w przygotowaniu** - skrypt odpowiedzialne za realizację przenośności numerów realizowanych w ramach projektu PLICBD2.
