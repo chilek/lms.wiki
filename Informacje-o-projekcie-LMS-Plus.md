@@ -25,7 +25,7 @@ jakość obsługi. Zapraszamy do dołączenia do projektu LMS Plus - [biuro@chil
 
 [kreator umów oparty o schematy promocyjne](https://github.com/chilek/lms-plus/tree/contract-promo)
 
-[raporty WWPE oraz lokalizacja PLICBD](https://github.com/chilek/lms-plus/tree/uke)
+[raporty WWPE oraz lokalizacja PLICBD2](https://github.com/chilek/lms-plus/tree/uke)
 
 Uwaga! Dziennik/archiwum transakcji został już zintegrowany z publicznie dostępną gałęzią LMS.
 
