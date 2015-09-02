@@ -7,7 +7,15 @@ Każdy uczestnik za opłatą miesięczną w wysokości 200 zł netto uzyskuje do
 Uczestnik uzyskuje dostęp do utrzymywanych na bieżąco dodatków do publicznie dostępnej gałęzi LMS (lista wszystkich obecnie dostępnych dodatków jest dostępna poniżej i aktualizowana na bieżąco).
 Wszystkie dodatki przechowywane są w odrębnych gałęziach systemu kontroli wersji git. Dzięki temu możliwe jest
 sprawne zarządzanie dodatkami udostępnianymi w ramach projektu poprzez wykonywanie półautomatycznych synchronizacji zachodzących zmian w kodzie. Dokumentację systemu git znajdziemy pod adresem [https://git-scm.com/doc](https://git-scm.com/doc). Uczestnicy projektu są traktowani przez opiekuna projektu LMS Plus priorytetowo i uzyskują odpowiedzi na pytania techniczne w pierwszej kolejności przed resztą społeczności internetowej. Nasze rozwiązania oparte są na kilkunastu latach doświadczeń w programowaniu w środowisku sieciowym (m.in. uczestnictwo w projektach Kadu oraz LMS). Gwarantujemy zadowolenie i najwyższą technicznie
-jakość obsługi. Zapraszamy do dołączenia do projektu LMS Plus - [biuro@chilan.com](mailto:biuro@chilan.com?subject=projekt LMS Plus)!
+jakość obsługi.
+
+## Dołączenie do projektu LMS Plus
+
+Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając maila na adres [biuro@chilan.com](mailto:biuro@chilan.com?subject=projekt LMS Plus) o następującej treści:
+ 1. Dane firmy do wystawianych faktur.
+ 2. Adres email na który będą automatycznie wysyłane faktury.
+ 3. Adres email do zapisania na listę mailingową LMS Plus.
+ 4. Nazwa konta w systemie github.com.
 
 ## Spis gałęzi repozytorium projektu LMS Plus
 
