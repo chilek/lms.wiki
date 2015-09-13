@@ -33,7 +33,7 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [kreator umów oparty o schematy promocyjne](https://github.com/chilek/lms-plus/tree/contract-promo)
 
-[raporty WWPE](https://github.com/chilek/lms-plus/tree/uke)
+[raporty WWPE do UKE](https://github.com/chilek/lms-plus/tree/uke)
 
 [integracja z systemem PLICBD2 (trwają intensywne prace)](https://github.com/chilek/lms-plus/tree/plicbd)
 
