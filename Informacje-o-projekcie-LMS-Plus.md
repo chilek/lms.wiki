@@ -35,6 +35,8 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [raporty WWPE do UKE](https://github.com/chilek/lms-plus/tree/uke)
 
+[wtyczka: obsługa magazynu (wymaga testów)](https://github.com/chilek/lms-plus/tree/stock)
+
 [wtyczka integrująca z systemem PLICBD2 (trwają intensywne prace)](https://github.com/chilek/lms-plus/tree/plicbd)
 
 Uwaga! Dziennik/archiwum transakcji został już zintegrowany z publicznie dostępną gałęzią LMS.
