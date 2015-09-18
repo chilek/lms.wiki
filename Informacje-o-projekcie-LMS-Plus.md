@@ -37,6 +37,6 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [wtyczka: obsługa magazynu (wymaga testów)](https://github.com/chilek/lms-plus/tree/stock)
 
-[wtyczka integrująca z systemem PLICBD2 (trwają intensywne prace)](https://github.com/chilek/lms-plus/tree/plicbd)
+[wtyczka integrująca z systemem PLICBD2 (trwają intensywne prace - testy integracyjne zakończone sukcesem)](https://github.com/chilek/lms-plus/tree/plicbd)
 
 Uwaga! Dziennik/archiwum transakcji został już zintegrowany z publicznie dostępną gałęzią LMS.
