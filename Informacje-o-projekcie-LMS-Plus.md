@@ -17,6 +17,8 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
  3. Adres email do zapisania na listę mailingową LMS Plus.
  4. Nazwa konta w systemie github.com.
 
+[Regulamin projektu LMS Plus](https://www.chilan.com/lms-plus/lms-plus-regulamin.pdf)
+
 ## Spis gałęzi repozytorium projektu LMS Plus
 
 [gałąź główna (klon publicznie dostępnej gałęzi master)](https://github.com/chilek/lms-plus/tree/master)
