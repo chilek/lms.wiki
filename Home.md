@@ -2,6 +2,7 @@
 
 **Latest versions**
 
+[1.11.18](https://github.com/lmsgit/lms/archive/LMS_011118.zip)  
 [1.11.17](https://github.com/lmsgit/lms/archive/LMS_011117.zip)  
 [1.11.16](https://github.com/lmsgit/lms/archive/LMS_011116.zip)  
 [1.11.15](https://github.com/lmsgit/lms/archive/LMS_011115.zip)  
