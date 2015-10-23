@@ -19,6 +19,14 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [Regulamin projektu LMS Plus](https://www.chilan.com/lms-plus/lms-plus-regulamin.pdf)
 
+## Dostęp do repozytorium projektu LMS Plus
+
+ 1. [Przygotowanie pary kluczy ssh umożliwiających dostęp do repozytorium](https://help.github.com/articles/generating-ssh-keys/).
+ 2. Wykonanie lokalnej kopii repozytorium dla gałęzi master:
+```bash
+git clone git@github.com:chilek/lms-plus.git lms
+```
+
 ## Spis gałęzi repozytorium projektu LMS Plus
 
 [gałąź główna (klon publicznie dostępnej gałęzi master)](https://github.com/chilek/lms-plus/tree/master)
