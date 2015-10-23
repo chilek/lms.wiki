@@ -22,10 +22,20 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 ## Dostęp do repozytorium projektu LMS Plus
 
  1. [Przygotowanie pary kluczy ssh umożliwiających dostęp do repozytorium](https://help.github.com/articles/generating-ssh-keys/).
- 2. Wykonanie lokalnej kopii repozytorium dla gałęzi master w lokalnym katalogu lms:
-```bash
-git clone git@github.com:chilek/lms-plus.git lms
-```
+ 2. Dla wygody dopisać informacje o dostępie ssh do github w lokalnym pliku **~/.ssh/config**:
+
+ ```
+ Host github.com
+        User git
+        Hostname github.com
+        PreferredAuthentications publickey
+        IdentityFile /home/nazwa_użytkownika/.ssh/id_rsa
+ ```
+ 3. Wykonanie lokalnej kopii repozytorium dla gałęzi master w lokalnym katalogu lms:
+
+ ```bash
+ git clone git@github.com:chilek/lms-plus.git lms
+ ```
 
 ## Spis gałęzi repozytorium projektu LMS Plus
 
