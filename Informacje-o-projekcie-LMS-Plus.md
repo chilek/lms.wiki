@@ -29,7 +29,7 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
         User git
         Hostname github.com
         PreferredAuthentications publickey
-        IdentityFile /home/nazwa_użytkownika/.ssh/id_rsa
+        IdentityFile /home/nazwa_użytkownika/.ssh/nazwa_pliku_z_kluczem_prywatnym
  ```
  3. Wykonanie lokalnej kopii repozytorium dla gałęzi master w lokalnym katalogu lms:
 
