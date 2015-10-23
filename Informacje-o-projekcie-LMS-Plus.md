@@ -22,7 +22,7 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 ## Dostęp do repozytorium projektu LMS Plus
 
  1. [Przygotowanie pary kluczy ssh umożliwiających dostęp do repozytorium](https://help.github.com/articles/generating-ssh-keys/).
- 2. Dla wygody dopisać informacje o dostępie ssh do github w lokalnym pliku **~/.ssh/config**:
+ 2. Dla wygody warto dopisać informacje o dostępie ssh do github w lokalnym pliku **~/.ssh/config**:
 
  ```
  Host github.com
