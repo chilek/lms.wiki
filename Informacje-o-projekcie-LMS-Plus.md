@@ -59,4 +59,6 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [wtyczka: integracja z systemem PLICBD2](https://github.com/chilek/lms-plus/tree/plicbd)
 
+[wtyczka: integracja ze speedtest.pl](https://github.com/chilek/lms-plus/tree/speedtest)
+
 Uwaga! Dziennik/archiwum transakcji został już zintegrowany z publicznie dostępną gałęzią LMS.
