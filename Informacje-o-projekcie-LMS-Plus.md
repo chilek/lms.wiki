@@ -39,6 +39,8 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 ## Spis gałęzi repozytorium projektu LMS Plus
 
+**Uwaga: linki poniżej są dostępne wyłącznie dla uczestników projektu!**
+
 [gałąź główna (klon publicznie dostępnej gałęzi master)](https://github.com/chilek/lms-plus/tree/master)
 
 [wtyczka: obsługa gpon urządzeń firmy ZTE](https://github.com/chilek/lms-plus/tree/gpon-zte)
