@@ -67,4 +67,6 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [wtyczka: statystyki w oparciu o pakiet narzędziowy RRDTOOL](https://github.com/chilek/lms-plus/tree/rrdstats)
 
+[dodatkowe skrypty integracyjne](https://github.com/chilek/lms-plus/tree/backend-scripts)
+
 Uwaga! Dziennik/archiwum transakcji został już zintegrowany z publicznie dostępną gałęzią LMS.
