@@ -85,6 +85,9 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [wtyczka: integracja ze speedtest.pl](https://github.com/chilek/lms-plus/tree/speedtest)
 
+![Informacje o komputerze](https://www.chilan.com/lms-plus/screenshots/speedtest - informacje o komputerze.png)
+![Panel abonencki](https://www.chilan.com/lms-plus/screenshots/speedtest - panel abonencki.png)
+
 [wtyczka: statystyki w oparciu o pakiet narzędziowy RRDTOOL](https://github.com/chilek/lms-plus/tree/rrdstats)
 
 ![Okno powitalne](https://www.chilan.com/lms-plus/screenshots/rrdstats - okno powitalne.png)
