@@ -47,15 +47,28 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [wtyczka: obsługa gpon urządzeń firmy ZTE](https://github.com/chilek/lms-plus/tree/gpon-zte)
 
+![Informacje o końcówce](https://www.chilan.com/lms-plus/screenshots/gpon-zte - informacje onu.png)
+![Lista końcówek](https://www.chilan.com/lms-plus/screenshots/gpon-zte - lista onu.png)
+![model końcówki](https://www.chilan.com/lms-plus/screenshots/gpon-zte - model onu.png)
+![nowa końcówka](https://www.chilan.com/lms-plus/screenshots/gpon-zte - nowe onu.png)
+
 [wtyczka: obsługa gpon urządzeń firmy Dasan](https://github.com/chilek/lms-plus/tree/gpon-dasan)
 
 [wtyczka: obsługa platformy VoIP Hiperus C5](https://github.com/chilek/lms-plus/tree/hiperus)
 
 [wtyczka: obsługa platformy IPTV Jambox](https://github.com/chilek/lms-plus/tree/jambox)
 
+![Konfiguracja](https://www.chilan.com/lms-plus/screenshots/jambox - konfiguracja.png)
+![Lista STB](https://www.chilan.com/lms-plus/screenshots/jambox - lista stb.png)
+![Pakiety TV](https://www.chilan.com/lms-plus/screenshots/jambox - pakiety.png)
+![Zdarzenia billingowe](https://www.chilan.com/lms-plus/screenshots/jambox - zdarzenia billingowe.png)
+
 [wtyczka: obsługa platformy Nettelekom (w przygotowaniu)](https://github.com/chilek/lms-plus/tree/nettelekom)
 
 [kreator umów oparty o schematy promocyjne](https://github.com/chilek/lms-plus/tree/contract-promo)
+
+![Formularz](https://www.chilan.com/lms-plus/screenshots/umowy-promocyjne-formularz.png)
+![Konfiguracja](https://www.chilan.com/lms-plus/screenshots/umowy-promocyjne-konfiguracja.png)
 
 [raporty WWPE do UKE](https://github.com/chilek/lms-plus/tree/uke)
 
@@ -63,9 +76,22 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [wtyczka: integracja z systemem PLICBD2](https://github.com/chilek/lms-plus/tree/plicbd)
 
+![Informacje o sprawie](https://www.chilan.com/lms-plus/screenshots/plicbd2 - informacje o sprawie.png)
+![Konfiguracja](https://www.chilan.com/lms-plus/screenshots/plicbd2 - konfiguracja.png)
+![Lista spraw](https://www.chilan.com/lms-plus/screenshots/plicbd2 - lista spraw.png)
+![Nowa sprawa](https://www.chilan.com/lms-plus/screenshots/plicbd2 - nowa sprawa.png)
+![Zmiana numeru rutingowego](https://www.chilan.com/lms-plus/screenshots/plicbd2 - zmiana numeru rutingowego.png)
+![Zwrot numeru](https://www.chilan.com/lms-plus/screenshots/plicbd2 - zwrot numeru.png)
+
 [wtyczka: integracja ze speedtest.pl](https://github.com/chilek/lms-plus/tree/speedtest)
 
 [wtyczka: statystyki w oparciu o pakiet narzędziowy RRDTOOL](https://github.com/chilek/lms-plus/tree/rrdstats)
+
+![Okno powitalne](https://www.chilan.com/lms-plus/screenshots/rrdstats - okno powitalne.png)
+![Statystyki komputera](https://www.chilan.com/lms-plus/screenshots/rrdstats - statystyki komputera.png)
+![Wybrany komputer - ostatnia godzina](https://www.chilan.com/lms-plus/screenshots/rrdstats - wybrany komputer - ostatnia godzina.png)
+![Wybrany komputer - ostatnie 6 godzin](https://www.chilan.com/lms-plus/screenshots/rrdstats - wybrany komputer - ostatnie 6 godzin.png)
+![Zbiorcze - ostatnia godzina](https://www.chilan.com/lms-plus/screenshots/rrdstats - zbiorcze - ostatnia godzina.png)
 
 [dodatkowe skrypty integracyjne](https://github.com/chilek/lms-plus/tree/backend-scripts)
 
