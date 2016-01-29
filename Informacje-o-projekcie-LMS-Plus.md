@@ -96,6 +96,8 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 ![Wybrany komputer - ostatnie 6 godzin](https://www.chilan.com/lms-plus/screenshots/rrdstats - wybrany komputer - ostatnie 6 godzin.png)
 ![Zbiorcze - ostatnia godzina](https://www.chilan.com/lms-plus/screenshots/rrdstats - zbiorcze - ostatnia godzina.png)
 
+[wtyczka: integracja telewizji Evio](https://github.com/chilek/lms-plus/tree/evio)
+
 [dodatkowe skrypty integracyjne](https://github.com/chilek/lms-plus/tree/backend-scripts)
 
 Uwaga! Dziennik/archiwum transakcji został już zintegrowany z publicznie dostępną gałęzią LMS.
