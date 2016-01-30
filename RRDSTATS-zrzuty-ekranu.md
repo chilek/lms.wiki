@@ -1,0 +1,5 @@
+![Okno powitalne](https://www.chilan.com/lms-plus/screenshots/rrdstats - okno powitalne.png)
+![Statystyki komputera](https://www.chilan.com/lms-plus/screenshots/rrdstats - statystyki komputera.png)
+![Wybrany komputer - ostatnia godzina](https://www.chilan.com/lms-plus/screenshots/rrdstats - wybrany komputer - ostatnia godzina.png)
+![Wybrany komputer - ostatnie 6 godzin](https://www.chilan.com/lms-plus/screenshots/rrdstats - wybrany komputer - ostatnie 6 godzin.png)
+![Zbiorcze - ostatnia godzina](https://www.chilan.com/lms-plus/screenshots/rrdstats - zbiorcze - ostatnia godzina.png)
