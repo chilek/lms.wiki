@@ -61,14 +61,7 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [wtyczka: obsługa magazynu](https://github.com/chilek/lms-plus/tree/stock)
 
-[wtyczka: integracja z systemem PLICBD2](https://github.com/chilek/lms-plus/tree/plicbd)
-
-![Informacje o sprawie](https://www.chilan.com/lms-plus/screenshots/plicbd2 - informacje o sprawie.png)
-![Konfiguracja](https://www.chilan.com/lms-plus/screenshots/plicbd2 - konfiguracja.png)
-![Lista spraw](https://www.chilan.com/lms-plus/screenshots/plicbd2 - lista spraw.png)
-![Nowa sprawa](https://www.chilan.com/lms-plus/screenshots/plicbd2 - nowa sprawa.png)
-![Zmiana numeru rutingowego](https://www.chilan.com/lms-plus/screenshots/plicbd2 - zmiana numeru rutingowego.png)
-![Zwrot numeru](https://www.chilan.com/lms-plus/screenshots/plicbd2 - zwrot numeru.png)
+[wtyczka: integracja z systemem PLICBD2](https://github.com/chilek/lms-plus/tree/plicbd) - **[zrzuty ekranu](https://github.com/lmsgit/lms/wiki/PLICBD-zrzuty-ekranu)**
 
 [wtyczka: integracja ze speedtest.pl](https://github.com/chilek/lms-plus/tree/speedtest)
 
