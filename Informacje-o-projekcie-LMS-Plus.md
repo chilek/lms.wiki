@@ -55,10 +55,7 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [wtyczka: obsługa platformy Nettelekom (w przygotowaniu)](https://github.com/chilek/lms-plus/tree/nettelekom)
 
-[kreator umów oparty o schematy promocyjne](https://github.com/chilek/lms-plus/tree/contract-promo)
-
-![Formularz](https://www.chilan.com/lms-plus/screenshots/umowy-promocyjne-formularz.png)
-![Konfiguracja](https://www.chilan.com/lms-plus/screenshots/umowy-promocyjne-konfiguracja.png)
+[kreator umów oparty o schematy promocyjne](https://github.com/chilek/lms-plus/tree/contract-promo) - **[zrzuty ekranu](https://github.com/lmsgit/lms/wiki/CONTRACT-PROMO-zrzuty-ekranu)**
 
 [raporty WWPE do UKE](https://github.com/chilek/lms-plus/tree/uke)
 
