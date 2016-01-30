@@ -45,12 +45,7 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [gałąź stabilna](https://github.com/chilek/lms-plus/tree/stable)
 
-[wtyczka: obsługa gpon urządzeń firmy ZTE](https://github.com/chilek/lms-plus/tree/gpon-zte)
-
-![Informacje o końcówce](https://www.chilan.com/lms-plus/screenshots/gpon-zte - informacje onu.png)
-![Lista końcówek](https://www.chilan.com/lms-plus/screenshots/gpon-zte - lista onu.png)
-![model końcówki](https://www.chilan.com/lms-plus/screenshots/gpon-zte - model onu.png)
-![nowa końcówka](https://www.chilan.com/lms-plus/screenshots/gpon-zte - nowe onu.png)
+[wtyczka: obsługa gpon urządzeń firmy ZTE](https://github.com/chilek/lms-plus/tree/gpon-zte) - [zrzuty ekranu](https://github/lmsgit/lms/wiki/GPON-ZTE zrzuty ekranu)
 
 [wtyczka: obsługa gpon urządzeń firmy Dasan](https://github.com/chilek/lms-plus/tree/gpon-dasan)
 
