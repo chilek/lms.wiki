@@ -65,13 +65,7 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [wtyczka: integracja ze speedtest.pl](https://github.com/chilek/lms-plus/tree/speedtest) - **[zrzuty ekranu](https://github.com/lmsgit/lms/wiki/SPEEDTEST-zrzuty-ekranu)**
 
-[wtyczka: statystyki w oparciu o pakiet narzędziowy RRDTOOL](https://github.com/chilek/lms-plus/tree/rrdstats)
-
-![Okno powitalne](https://www.chilan.com/lms-plus/screenshots/rrdstats - okno powitalne.png)
-![Statystyki komputera](https://www.chilan.com/lms-plus/screenshots/rrdstats - statystyki komputera.png)
-![Wybrany komputer - ostatnia godzina](https://www.chilan.com/lms-plus/screenshots/rrdstats - wybrany komputer - ostatnia godzina.png)
-![Wybrany komputer - ostatnie 6 godzin](https://www.chilan.com/lms-plus/screenshots/rrdstats - wybrany komputer - ostatnie 6 godzin.png)
-![Zbiorcze - ostatnia godzina](https://www.chilan.com/lms-plus/screenshots/rrdstats - zbiorcze - ostatnia godzina.png)
+[wtyczka: statystyki w oparciu o pakiet narzędziowy RRDTOOL](https://github.com/chilek/lms-plus/tree/rrdstats) - **[zrzuty ekranu](https://github.com/lmsgit/lms/wiki/RRDSTATS-zrzuty-ekranu)**
 
 [wtyczka: integracja telewizji Evio](https://github.com/chilek/lms-plus/tree/evio)
 
