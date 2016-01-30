@@ -45,7 +45,7 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [gałąź stabilna](https://github.com/chilek/lms-plus/tree/stable)
 
-[wtyczka: obsługa gpon urządzeń firmy ZTE](https://github.com/chilek/lms-plus/tree/gpon-zte) - [[zrzuty ekranu]](https://github.com/lmsgit/lms/wiki/GPON-ZTE-zrzuty-ekranu)
+[wtyczka: obsługa gpon urządzeń firmy ZTE](https://github.com/chilek/lms-plus/tree/gpon-zte) - *[zrzuty ekranu]*(https://github.com/lmsgit/lms/wiki/GPON-ZTE-zrzuty-ekranu)
 
 [wtyczka: obsługa gpon urządzeń firmy Dasan](https://github.com/chilek/lms-plus/tree/gpon-dasan)
 
