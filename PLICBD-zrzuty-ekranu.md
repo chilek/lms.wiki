@@ -1,0 +1,6 @@
+![Informacje o sprawie](https://www.chilan.com/lms-plus/screenshots/plicbd2 - informacje o sprawie.png)
+![Konfiguracja](https://www.chilan.com/lms-plus/screenshots/plicbd2 - konfiguracja.png)
+![Lista spraw](https://www.chilan.com/lms-plus/screenshots/plicbd2 - lista spraw.png)
+![Nowa sprawa](https://www.chilan.com/lms-plus/screenshots/plicbd2 - nowa sprawa.png)
+![Zmiana numeru rutingowego](https://www.chilan.com/lms-plus/screenshots/plicbd2 - zmiana numeru rutingowego.png)
+![Zwrot numeru](https://www.chilan.com/lms-plus/screenshots/plicbd2 - zwrot numeru.png)
