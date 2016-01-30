@@ -45,18 +45,13 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [gałąź stabilna](https://github.com/chilek/lms-plus/tree/stable)
 
-[wtyczka: obsługa gpon urządzeń firmy ZTE](https://github.com/chilek/lms-plus/tree/gpon-zte) - *[zrzuty ekranu](https://github.com/lmsgit/lms/wiki/GPON-ZTE-zrzuty-ekranu)*
+[wtyczka: obsługa gpon urządzeń firmy ZTE](https://github.com/chilek/lms-plus/tree/gpon-zte) - **[zrzuty ekranu](https://github.com/lmsgit/lms/wiki/GPON-ZTE-zrzuty-ekranu)**
 
 [wtyczka: obsługa gpon urządzeń firmy Dasan](https://github.com/chilek/lms-plus/tree/gpon-dasan)
 
 [wtyczka: obsługa platformy VoIP Hiperus C5](https://github.com/chilek/lms-plus/tree/hiperus)
 
-[wtyczka: obsługa platformy IPTV Jambox](https://github.com/chilek/lms-plus/tree/jambox)
-
-![Konfiguracja](https://www.chilan.com/lms-plus/screenshots/jambox - konfiguracja.png)
-![Lista STB](https://www.chilan.com/lms-plus/screenshots/jambox - lista stb.png)
-![Pakiety TV](https://www.chilan.com/lms-plus/screenshots/jambox - pakiety.png)
-![Zdarzenia billingowe](https://www.chilan.com/lms-plus/screenshots/jambox - zdarzenia billingowe.png)
+[wtyczka: obsługa platformy IPTV Jambox](https://github.com/chilek/lms-plus/tree/jambox) - **[zrzuty ekranu](https://github.com/lmsgit/lms/wiki/JAMBOX-zrzuty-ekranu)**
 
 [wtyczka: obsługa platformy Nettelekom (w przygotowaniu)](https://github.com/chilek/lms-plus/tree/nettelekom)
 
