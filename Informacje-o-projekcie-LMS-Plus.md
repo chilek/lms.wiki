@@ -1,8 +1,4 @@
-## Warunki uczestnictwa w projekcie LMS Plus
-
-Każdy uczestnik za opłatą miesięczną w wysokości 200 zł netto uzyskuje dostęp do prywatnego repozytorium git bazującego na publicznym repozytorium LMS-a. Przystąpienie do projektu jest możliwe na co najmniej rok. Po roku uczestnik może wycofać się z projektu za miesięcznym wypowiedzeniem.
-
-## Korzyści uczestnika projektu
+## Korzyści uczestnika projektu LMS Plus
 
 Uczestnik uzyskuje dostęp do specjalnej gałęzi stabilnej LMS oraz utrzymywanych na bieżąco dodatków do publicznie dostępnej gałęzi LMS (lista wszystkich obecnie dostępnych dodatków jest dostępna poniżej i aktualizowana na bieżąco).
 Wszystkie dodatki przechowywane są w odrębnych gałęziach systemu kontroli wersji git. Dzięki temu możliwe jest
@@ -72,3 +68,7 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 [dodatkowe skrypty integracyjne](https://github.com/chilek/lms-plus/tree/backend-scripts)
 
 Uwaga! Dziennik/archiwum transakcji został już zintegrowany z publicznie dostępną gałęzią LMS.
+
+## Warunki uczestnictwa w projekcie LMS Plus
+
+Każdy uczestnik za opłatą miesięczną w wysokości 200 zł netto uzyskuje dostęp do prywatnego repozytorium git bazującego na publicznym repozytorium LMS-a. Przystąpienie do projektu jest możliwe na co najmniej rok. Po roku uczestnik może wycofać się z projektu za miesięcznym wypowiedzeniem.
