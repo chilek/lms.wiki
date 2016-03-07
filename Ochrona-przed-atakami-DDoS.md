@@ -50,4 +50,25 @@ Jako element odpowiadający za kolekcjonowanie i jednoczesne agregowanie informa
  make install
  ```
  [Więcej informacji](https://github.com/pmacct/pmacct/blob/master/INSTALL) na temat instalacji oprogramowania pmacct.
-4. 
+4. Przygotowujemy plik konfiguracyjny daemona **nfacctd**, który będzie odpowiadał za:
+ * przyjmowanie strumienia informacji o przepływach sieciowych w oparciu o protokół NetFlow,
+ * agregowanie informacji o przepływach do poziomu docelowych i źródłowych adresów IP używanych w sieci lokalnej.
+ Przykładowy plik konfiguracyjny:
+ ```
+ debug: false
+ daemonize: true
+ plugin_buffer_size: 16384
+ nfacctd_port: 2055
+ aggregate[inbound]: dst_host
+ aggregate[outbound]: src_host
+ aggregate_filter[inbound]: dst net 192.168.0.0/16 or dst net 172.16.0.0/12 or dst net 10.0.0.0/8
+ aggregate_filter[outbound]: src net 192.168.0.0/16 or src net 172.16.0.0/12 or src net 10.0.0.0/8
+ plugins: memory[inbound], memory[outbound]
+ imt_path[inbound]: /tmp/pmacct_inbound.pipe
+ imt_path[outbound]: /tmp/pmacct_outbound.pipe
+ ```
+ 
+5. Uruchamiamy daemona nfacctd poniższym poleceniem (zakładamy, że plik konfiguracyjny z punktu 4 został zapisany pod nazwą **/etc/nfacctd.conf**):
+ ```bash
+ nfacctd -f /etc/nfacctd.conf
+ ```
