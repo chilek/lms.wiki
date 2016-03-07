@@ -318,6 +318,6 @@ Skrypty tutaj opisywane umożliwiają automatyzację blokady ruchu kierowanego d
  ```
  Skrypt korzysta z ustawień konfiguracyjnych z tego samego pliku, który został wskazany dla **ddos-detect.sh**.
 
-# Wdrożenie "pod klucz"
+## Wdrożenie "pod klucz"
 
 Możliwe jest wdrożenie rozwiązania "pod klucz". Koszt wszystkich prac (niezależnie od dystrybucji systemu czy rozwiązań sprzętowych) to 1000 zł netto. Porównując koszt takiego rozwiązania z rozwiązaniem **WanGuard**, gdzie płacimy za masę niepotrzebnych rzeczy i do tego rocznie (ok. 2000 zł). Pozwala to zaoszczędzić znaczne środki finansowe. W przypadku wdrożeń **WanGuard** należy pamiętać również o tym, że ten system nie skonfiguruje się samoistnie!
