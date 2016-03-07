@@ -226,7 +226,7 @@ Skrypty tutaj opisywane umożliwiają automatyzację blokady ruchu kierowanego d
  # nasz numer systemu autonomicznego (ASN)
  OUR_ASN="200000"
  # nazwa route-map'y znakującej prefiksy bgp communities wskazujące blackholing prefiksu
- BGP_BLACKHOLE_ROUTE_MAP="TENNET-BLACKHOLE"
+ BGP_BLACKHOLE_ROUTE_MAP="FIRMA-BLACKHOLE"
  # adresy email na które wysyłane są powiadomienia
  MAILTO="-c admin@firma.pl,0048666666666@firma.pl, biuro@firma.pl"
  # próg przepustowości w kbit/s przypadający na każdy adres IP określający poziom ruchu,
