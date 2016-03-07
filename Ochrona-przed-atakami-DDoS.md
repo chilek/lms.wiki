@@ -75,9 +75,11 @@ Jako element odpowiadający za kolekcjonowanie i jednoczesne agregowanie informa
 
 6. Weryfikujemy poprawność konfiguracji NetFlow exportera i NetFlow collectora poniższymi poleceniami:
  ```bash
- # wyświetlenie liczników ruchu (pakiety i bajty danych) dla ruchu przychodzącego z internetu - agregacja do adresów IP, pierwsze 10 generujące największy ruch
+ # wyświetlenie liczników ruchu (pakiety i bajty danych) dla ruchu przychodzącego z internetu
+ # agregacja do adresów IP z sieci lokalnej, pierwsze 10 generujące największy ruch
  pmacct -p /tmp/pmacct_inbound.pipe -O csv -s -T bytes,10 -E ' '
- # wyświetlenie liczników ruchu (pakiety i bajty danych) dla ruchu wychodzącego do internetu - agregacja do adresów IP, pierwsze 10 generujące największy ruch
+ # wyświetlenie liczników ruchu (pakiety i bajty danych) dla ruchu wychodzącego do internetu
+ # agregacja do adresów IP z sieci lokalnej, pierwsze 10 generujące największy ruch
  pmacct -p /tmp/pmacct_outbound.pipe -O csv -s -T bytes,10 -E ' '
  ```
  Jeśli w terminalu wyświetlają się informacje podobne do poniższych oznacza to, że konfiguracja wykonana do tego momentu jest poprawna:
