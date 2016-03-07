@@ -224,7 +224,7 @@ Skrypty tutaj opisywane umożliwiają automatyzację blokady ruchu kierowanego d
  # ataki DDoS wykrywamy w tej konfiguracji dla ruchu przychodzącego z internetu
  PMACCT_PIPE="/tmp/pmacct_inbound.pipe"
  # nasz numer systemu autonomicznego (ASN)
- OUR_ASN="203677"
+ OUR_ASN="200000"
  # nazwa route-map'y znakującej prefiksy bgp communities wskazujące blackholing prefiksu
  BGP_BLACKHOLE_ROUTE_MAP="TENNET-BLACKHOLE"
  # adresy email na które wysyłane są powiadomienia
