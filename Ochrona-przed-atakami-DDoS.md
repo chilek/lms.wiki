@@ -4,7 +4,7 @@ W artykule zakładamy, że wszystkie elementy rozwiązania działają na pojedyn
 
 ## Flow Exporter
 
-Jako element odpowiadający za eksport informacji o przepływach sieciowych wykorzystamy rozszerzenie netfiltra o nazwie **ipt_NETFLOW** [strona domowa projektu ipt-netflow](https://sourceforge.net/projects/ipt-netflow/). Oczywiście możliwe jest wykorzystanie inny rozwiązań sprzętowych, np. Cisco (**NetFlow**), Juniper (**sFlow**), itd.
+Jako element odpowiadający za eksport informacji o przepływach sieciowych wykorzystamy rozszerzenie netfiltra o nazwie **ipt_NETFLOW** [strona domowa projektu ipt-netflow](https://sourceforge.net/projects/ipt-netflow/). Oczywiście możliwe jest wykorzystanie innych rozwiązań sprzętowych, np. Cisco (**NetFlow**), Juniper (**sFlow**), itd.
 
 1. Najnowszą wersję pobierzemy spod adresu [wskazującego najnowszą wersję oprogramowania](https://sourceforge.net/projects/ipt-netflow/files/latest/download). W kolejnych punktach zakładamy, że plik o nazwie **ipt-netflow-2.2.tgz** zostało pobrany do katalogu **/usr/src**.
 2. Rozpakowujemy archiwum z kodem źródłowym:
