@@ -247,3 +247,73 @@ Skrypty tutaj opisywane umożliwiają automatyzację blokady ruchu kierowanego d
  	1.1.1.8
  	1.1.1.9
  "
+ ```
+2. Skrypt **dynamic-nat.sh** odpowiadający za maskowanie poprzez NAT atakowanych adresów IP. Skrypt powoduje, żeabonent korzystający z dostępu do internetu na atakowanym IP uzyskuje tymczasowy adres ze zbioru adresów zapasowych IP i nadal może korzystać z dostępu do internetu.
+ 
+ ```bash
+ #!/bin/bash
+ 
+ # (c) 2016 by Tomasz Chiliński <tomasz.chilinski@chilan.com>
+ 
+ PATH="/bin:/sbin:/usr/bin:/usr/sbin"
+ LOCK_FILE="/tmp/dynamic-nat.lock"
+ 
+ if (( $# != 2 )); then
+ 	echo "$0: Syntax error!"
+ 	exit 1
+ fi
+ 
+ if echo $1 |grep -qv "^\(add\|del\)$" 2>/dev/null; then
+ 	echo "$0: Bad command $1!"
+ 	exit 2
+ fi
+ 
+ if echo $2 |grep -qv "^\([0-9]\{1,3\}\.\)\{3\}[0-9]\{1,3\}$" 2>/dev/null; then
+ 	echo "$0: Bad ip address syntax: $2!"
+ 	exit 3
+ fi
+ 
+ COMMAND="$1"
+ IP="$2"
+ 
+ function find_first_free() {
+ 	local ip
+ 	for ip in ${DYNAMIC_NAT_ADDRESSES}; do
+ 		if [ ! -s ${DYNAMIC_NAT_FILE} ] || grep -qv "\s${ip}$" ${DYNAMIC_NAT_FILE} 2>/dev/null; then
+ 			echo ${ip}
+ 			break;
+ 		fi
+ 	done
+ }
+ 
+ (
+ 	if flock 200; then
+ 		iptables-save -t nat |grep "^-A\s\+SNAT_" >${NAT_FILE}
+ 		gawk '/^-A[[:blank:]]+SNAT_(PUB|PRIV)/ { print $4, $8;}' ${NAT_FILE} >${NORMAL_NAT_FILE}
+ 		gawk '/^-A[[:blank:]]+SNAT_BLACKHOLE/ { print $4, $8;}' ${NAT_FILE} >${DYNAMIC_NAT_FILE}
+ 
+ 		if grep -q "\s${IP}$" ${NORMAL_NAT_FILE} 2>/dev/null; then
+ 			PRIV_IP="$(grep ${IP} ${NORMAL_NAT_FILE} |cut -d" " -f1)"
+ 			case "${COMMAND}" in
+ 				"add")
+ 					if [ ! -s ${DYNAMIC_NAT_FILE} ] || ! grep -q "^${PRIV_IP}\s" ${DYNAMIC_NAT_FILE} 2>/dev/null; then
+ 						FREE_IP=$(find_first_free $IP)
+ 						if [ ${FREE_IP} ]; then
+ 							iptables -t nat -A SNAT_BLACKHOLE -s ${PRIV_IP} -j SNAT --to source ${FREE_IP}
+ 						fi
+ 					fi
+ 					;;
+ 				"del")
+ 					if [ -s ${DYNAMIC_NAT_FILE} ] && grep -q "^${PRIV_IP}\s" ${DYNAMIC_NAT_FILE} 2>/dev/null; then
+ 						DYNAMIC_IP=$(grep "^${PRIV_IP}\s" ${DYNAMIC_NAT_FILE} |cut -d" " -f2)
+ 						iptables -t nat -D SNAT_BLACKHOLE -s ${PRIV_IP} -j SNAT --to-source ${DYNAMIC_IP}
+ 					fi
+ 					;;
+ 			esac
+ 		fi
+ 
+ 		rm -f ${NAT_FILE} ${NORMAL_NAT_FILE} ${DYNAMIC_NAT_FILE}
+ 	fi
+ ) 200>${LOCK_FILE}
+ ```
+ Skrypt korzysta z ustawień konfiguracyjnych z tego samego pliku, który został wskazany dla **ddos-detect.sh**.
