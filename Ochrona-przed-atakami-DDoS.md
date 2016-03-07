@@ -6,7 +6,7 @@ W artykule zakładamy, że wszystkie elementy rozwiązania działają na pojedyn
 
 Jako element odpowiadający za eksport informacji o przepływach sieciowych wykorzystamy rozszerzenie netfiltra o nazwie **ipt_NETFLOW** [strona domowa projektu ipt-netflow](https://sourceforge.net/projects/ipt-netflow/). Oczywiście możliwe jest wykorzystanie innych rozwiązań, np. Cisco (**NetFlow**), Juniper (**sFlow**), itd.
 
-1. Najnowszą wersję pobierzemy spod adresu [wskazującego najnowszą wersję oprogramowania](https://sourceforge.net/projects/ipt-netflow/files/latest/download). W kolejnych punktach zakładamy, że plik o nazwie **ipt-netflow-2.2.tgz** zostało pobrany do katalogu **/usr/src**.
+1. Najnowszą wersję pobierzemy [spod adresu](https://sourceforge.net/projects/ipt-netflow/files/latest/download). W kolejnych punktach zakładamy, że plik o nazwie **ipt-netflow-2.2.tgz** został pobrany do katalogu **/usr/src**.
 2. Rozpakowujemy archiwum z kodem źródłowym:
  
  ```bash
@@ -15,6 +15,7 @@ Jako element odpowiadający za eksport informacji o przepływach sieciowych wyko
 3. Kompilujemy i instalujemy rozszerzenie:
 
  ```bash
+ cd ipt-netflow-2.2
  ./configure --disable-snmp-agent
  make all install
  ```
@@ -33,4 +34,20 @@ Jako element odpowiadający za eksport informacji o przepływach sieciowych wyko
 
 ## Flow Collector
 
+Jako element odpowiadający za kolekcjonowanie i jednoczesne agregowanie informacji o przepływach sieciowych użyjemy oprogramowania [pmacct](http://www.pmacct.net).
 
+1. Najnowszą wersję pobierzemy [spod adresu](http://www.pmacct.net/#downloads). W kolejnych punktach zakładamy, że plik o nazwie **pmacct-1.5.3.tar.gz** został pobrany do katalogu **/usr/src**.
+2. Rozpakowujemy archiwum z kodem źródłowym:
+ 
+ ```bash
+ tar xf pmacct-1.5.3.tar.gz
+ ```
+3. Kompilujemy i instalujemy oprogramowanie:
+ 
+ ```bash
+ cd pmacct-1.5.3
+ ./configure --disable-debug
+ make install
+ ```
+ [Więcej informacji](https://github.com/pmacct/pmacct/blob/master/INSTALL) na temat instalacji oprogramowania pmacct.
+4. 
