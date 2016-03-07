@@ -212,3 +212,38 @@ Skrypty tutaj opisywane umożliwiają automatyzację blokady ruchu kierowanego d
  	sleep 5
  done
  ```
+ Skrypt wymaga przy uruchomieniu podania parametru wskazującego jego ustawienia konfiguracyjne. Przykładowy plik konfiguracyjny przedstawiamy poniżej (można go zapisać np. pod nazwą **/etc/sysconfig/ddos**:
+ 
+ ```bash
+ LOG_FILE="/tmp/ddos-detect-pmacct.log"
+ TIMESTAMP_FILE="/tmp/ddos-detect-timestamp"
+ NAT_FILE="/tmp/ddos-nat"
+ NORMAL_NAT_FILE="/tmp/ddos-normal-nat"
+ DYNAMIC_NAT_FILE="/tmp/ddos-dynamic-nat"
+
+ # ataki DDoS wykrywamy w tej konfiguracji dla ruchu przychodzącego z internetu
+ PMACCT_PIPE="/tmp/pmacct_inbound.pipe"
+ # nasz numer systemu autonomicznego (ASN)
+ OUR_ASN="203677"
+ # nazwa route-map'y znakującej prefiksy bgp communities wskazujące blackholing prefiksu
+ BGP_BLACKHOLE_ROUTE_MAP="TENNET-BLACKHOLE"
+ # adresy email na które wysyłane są powiadomienia
+ MAILTO="-c admin@firma.pl,0048666666666@firma.pl, biuro@firma.pl"
+ # próg przepustowości w kbit/s przypadający na każdy adres IP określający poziom ruchu,
+ # który jest traktowany jako atak DDoS (w przykładzie 100 Mbit/s)
+ THROUGHPUT_THRESHOLD="100000000"
+ # próg liczby pakietów na sekundę przypadający na każdy adres IP,
+ # który jest traktowany jako atak DDoS (w przykładzie 10 pakietów na sekundę)
+ PACKET_THRESHOLD="10000"
+ # zapasowe adresy IP używane do maskowania atakowanych IP
+ DYNAMIC_NAT_ADDRESSES="
+ 	1.1.1.1
+ 	1.1.1.2
+ 	1.1.1.3
+ 	1.1.1.4
+ 	1.1.1.5
+ 	1.1.1.6
+ 	1.1.1.7
+ 	1.1.1.8
+ 	1.1.1.9
+ "
