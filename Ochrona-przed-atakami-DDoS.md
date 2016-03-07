@@ -25,4 +25,12 @@ Jako element odpowiadający za eksport informacji o przepływach sieciowych wyko
  modprobe ipt_NETFLOW destination=127.0.0.1:2055 protocol=9 refresh_rate=1 active_timeout=1
  ```
  Zakładamy, że informacje o przepływach będą wysyłane do Flow Collectora zlokalizowanego pod adresem **127.0.0.1** port **2055**, używanym protokołem będzie **NetFlow** w wersji **9**, zaś uaktualnienia informacji o przepływach sieciowych będą wysyłane co 1 sekundę.
+5. Dodajemy regułę netfiltra aktywującą zbieranie informacji o przepływach sieciowych:
+ 
+ ```bash
+ iptables -t raw -A PREROUTING -j NETFLOW
+ ```
+
+## Flow Collector
+
 
