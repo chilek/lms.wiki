@@ -78,12 +78,7 @@ Jako element odpowiadający za kolekcjonowanie i jednoczesne agregowanie informa
  # wyświetlenie liczników ruchu (pakiety i bajty danych) dla ruchu przychodzącego z internetu
  # agregacja do adresów IP z sieci lokalnej, pierwsze 10 generujące największy ruch
  pmacct -p /tmp/pmacct_inbound.pipe -O csv -s -T bytes,10 -E ' '
- # wyświetlenie liczników ruchu (pakiety i bajty danych) dla ruchu wychodzącego do internetu
- # agregacja do adresów IP z sieci lokalnej, pierwsze 10 generujące największy ruch
- pmacct -p /tmp/pmacct_outbound.pipe -O csv -s -T bytes,10 -E ' '
- ```
- Jeśli w terminalu wyświetlają się informacje podobne do poniższych oznacza to, że konfiguracja wykonana do tego momentu jest poprawna:
- ```
+
  DST_IP PACKETS BYTES
  10.0.0.2 4231279 6778268330
  10.0.0.3 33109 47048445
@@ -95,8 +90,11 @@ Jako element odpowiadający za kolekcjonowanie i jednoczesne agregowanie informa
  10.0.0.9 1922 127714
  10.0.0.10 1311 82786
  10.0.0.11 1151 74642
- ```
- ```
+
+ # wyświetlenie liczników ruchu (pakiety i bajty danych) dla ruchu wychodzącego do internetu
+ # agregacja do adresów IP z sieci lokalnej, pierwsze 10 generujące największy ruch
+ pmacct -p /tmp/pmacct_outbound.pipe -O csv -s -T bytes,10 -E ' '
+
  SRC_IP PACKETS BYTES
  10.0.0.2 141640 80048208
  10.0.0.3 53334 76081686
@@ -109,3 +107,4 @@ Jako element odpowiadający za kolekcjonowanie i jednoczesne agregowanie informa
  10.0.0.10 145947 7407269
  10.0.0.11 93194 7102384
  ```
+ Jeśli w terminalu wyświetlają się informacje podobne do powyższych, oznacza to, że konfiguracja wykonana do tego momentu jest poprawna.
