@@ -116,7 +116,8 @@ Skrypty tutaj opisywane umożliwiają automatyzację blokady ruchu kierowanego d
 1. Skrypt **ddos-detect.sh** uruchomiony np. w sesji screen monitoruje stany liczników **nfacctd** i jeśli któryś z liczników przekracza zdefiniowane progi to:
  - dodaje atakowany adres IP jako prefiks o długości 32 bitów do rozgłaszanych przez bgp sieci IP z właściwościami określonymi route-mapą określoną zmienną konfiguracyjną **BLACKHOLE_ROUTE_MAP** (zakładamy wykorzystanie w tym celu lokalnej instalacji daemona bgpd **quagga**, jednak nie powinno być problemu ze zintegrowaniem rozwiązania z daemonem bgpd **bird**, jak również z dowolnym daemonem bgpd działających na innym urządzeniu niż opisywany skrypt),
  - dodaje atakowany adres IP do ipset o nazwie **blackhole** (dzięki temu ruch wchodzący w skład ataku nie obciąża procesora w atakowanym routerze),
- - poprzez opcjonalne uruchomienie skryptu **dynamic-nat.sh** maskuje atakowany adres IP.
+ - wysyła powiadomienie o ataku na wskazane adresy email (korzystając z bramki mail2sms lub skryptu **sendsms** z pakietu **smstools** można również skonfigurować powiadamianie sms-ami),
+ - poprzez opcjonalne uruchomienie skryptu **dynamic-nat.sh** maskuje atakowany adres IP, dzięki czemu abonent korzystający z atakowanego IP nadal może korzystać z dostępu do internetu.
  
  ```bash
  #!/bin/bash
@@ -203,7 +204,7 @@ Skrypty tutaj opisywane umożliwiają automatyzację blokady ruchu kierowanego d
  		done
  
  	if [ -s ${LOG_FILE} ]; then
- 		mail -s "[Tennet] DDoS attack" ${MAILTO} <${LOG_FILE}
+ 		mail -s "[Firma] DDoS attack" ${MAILTO} <${LOG_FILE}
  	fi
  
  	rm -f ${LOG_FILE}
