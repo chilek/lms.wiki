@@ -108,3 +108,106 @@ Jako element odpowiadający za kolekcjonowanie i jednoczesne agregowanie informa
  10.0.0.11 93194 7102384
  ```
  Jeśli w terminalu wyświetlają się informacje podobne do powyższych, oznacza to, że konfiguracja wykonana do tego momentu jest poprawna.
+
+## Skrypt wykrywający nienaturalnie duży ruch bajtowy i pakietowy
+
+Skrypty tutaj opisywane umożliwiają automatyzację blokady ruchu kierowanego do atakowanego IP (**ddos-detect.sh**) oraz tymczasowe zamaskowanie atakowanego adresu IP poprzez NAT adresem ze zbioru zapasowych adresów IP (**dynamic-nat.sh**).
+
+1. Skrypt **ddos-detect.sh** uruchomiony np. w sesji screen monitoruje stany liczników **nfacctd** i jeśli któryś z liczników przekracza zdefiniowane progi to:
+ - dodaje atakowany adres IP jako prefiks o długości 32 bitów do rozgłaszanych przez bgp sieci IP z właściwościami określonymi route-mapą określoną zmienną konfiguracyjną **BLACKHOLE_ROUTE_MAP** (zakładamy wykorzystanie w tym celu lokalnej instalacji daemona bgpd **quagga**, jednak nie powinno być problemu ze zintegrowaniem rozwiązania z daemonem bgpd **bird**, jak również z dowolnym daemonem bgpd działających na innym urządzeniu niż opisywany skrypt),
+ - dodaje atakowany adres IP do ipset o nazwie **blackhole** (dzięki temu ruch wchodzący w skład ataku nie obciąża procesora w atakowanym routerze),
+ - poprzez opcjonalne uruchomienie skryptu **dynamic-nat.sh** maskuje atakowany adres IP.
+ 
+ ```bash
+ #!/bin/bash
+ 
+ # (c) 2016 by Tomasz Chiliński <tomasz.chilinski@chilan.com>
+ 
+ PATH="/bin:/sbin:/usr/bin:/usr/sbin"
+ 
+ if [ $# -ne 1 ]; then
+ 	echo "$0: Syntax error!"
+ 	exit 1
+ fi
+ 
+ if [ ! -f "$1" ]; then
+ 	echo "$0: File $1 does not exist!"
+ 	exit 2
+ fi
+ 
+ CONFIG_FILE="$1"
+ CWD="`dirname $(readlink -f $0)`"
+ 
+ ionice -c 3 -p $$
+ renice -n 19 -p $$
+ 
+ while (true); do
+ 	. ${CONFIG_FILE}
+ 
+ 	export NAT_FILE NORMAL_NAT_FILE DYNAMIC_NAT_FILE DYNAMIC_NAT_ADDRESSES
+ 
+ 	if [ -s ${TIMESTAMP_FILE} ]; then
+ 		last_timestamp=$(cat ${TIMESTAMP_FILE})
+ 	else
+ 		last_timestamp=0
+ 	fi
+ 
+ 	timestamp=$(date +%s)
+ 	echo ${timestamp} >${TIMESTAMP_FILE}
+ 
+ 	time_interval="$((${timestamp}-${last_timestamp}))"
+ 	if [ ${time_interval} -gt 60 -o ${time_interval} -eq 0 ]; then
+ 		continue
+ 	fi
+ 
+ 	pmacct -p ${PMACCT_PIPE} -O csv -s -T bytes,10 -e -E' ' |grep "^[0-9]" \
+ 		|while read ip packets bytes; do
+ 			bitrate="$((${bytes}*8/${time_interval}))"
+ 			pps="$((${packets}/${time_interval}))"
+ 			if (( $bitrate > ${THROUGHPUT_THRESHOLD} && $pps > ${PACKET_THRESHOLD} )); then
+ 				if echo $ip |grep -q "^10\.168\."; then
+ 					regexp=$(echo $ip |sed 's/\./\\./g')
+ 					ip=`grep " $regexp " /etc/local.d/pub_ip.sh |sed -e 's/.\+--to-source\s\+\(.\+\)$/\1/g'`
+ 					if [ -z "$ip" ]; then
+ 						continue
+ 					fi
+ 				fi
+ 				ipset -q test blackhole $ip || {
+ 					echo "$ip: $(($bitrate/1024)) Kibit/s" >>${LOG_FILE}
+ 					ipset add blackhole $ip timeout $((900+$RANDOM/50))
+ 				}
+ 			fi
+ 		done
+ 
+ 	QUAGGA_IP_LIST="$(vtysh -c "show running-config" |grep "network.\+${BGP_BLACKHOLE_ROUTE_MAP}" |awk '{print $2;}' |cut -d"/" -f1 |sort)"
+ 	LINUX_IP_LIST="$(ipset list blackhole |grep "^[0-9]" |awk '{print $1;}' |sort)"
+ 
+ 	diff --unchanged-line-format "" --old-line-format "%L" --new-line-format "" \
+ 		<(echo ${QUAGGA_IP_LIST} |tr ' ' '\n') <(echo ${LINUX_IP_LIST} |tr ' ' '\n') \
+ 		|grep -v "^$" |while read ip; do
+ 			vtysh -c "conf t" -c "router bgp ${OUR_ASN}" -c "no network ${ip}/32"
+ 			echo "${ip} has been removed from blackhole." >>${LOG_FILE}
+ 			if [ -x ${CWD}/dynamic-nat.sh ]; then
+ 				${CWD}/dynamic-nat.sh del ${ip}
+ 			fi
+ 		done
+ 
+ 	diff --suppress-common-lines --unchanged-line-format "" --old-line-format "" --new-line-format "%L" \
+ 		<(echo ${QUAGGA_IP_LIST} |tr ' ' '\n') <(echo ${LINUX_IP_LIST} |tr ' ' '\n') \
+ 		|grep -v "^$" |while read ip; do
+ 			vtysh -c "conf t" -c "router bgp ${OUR_ASN}" -c "network ${ip}/32 route-map ${BGP_BLACKHOLE_ROUTE_MAP}"
+ 			echo "${ip} has been added to blackhole." >>${LOG_FILE}
+ 			if [ -x ${CWD}/dynamic-nat.sh ]; then
+ 				${CWD}/dynamic-nat.sh add ${ip}
+ 			fi
+ 		done
+ 
+ 	if [ -s ${LOG_FILE} ]; then
+ 		mail -s "[Tennet] DDoS attack" ${MAILTO} <${LOG_FILE}
+ 	fi
+ 
+ 	rm -f ${LOG_FILE}
+ 
+ 	sleep 5
+ done
+ ```
