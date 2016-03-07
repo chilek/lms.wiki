@@ -212,7 +212,7 @@ Skrypty tutaj opisywane umożliwiają automatyzację blokady ruchu kierowanego d
  	sleep 5
  done
  ```
- Skrypt wymaga przy uruchomieniu podania parametru wskazującego jego ustawienia konfiguracyjne. Przykładowy plik konfiguracyjny przedstawiamy poniżej (można go zapisać np. pod nazwą **/etc/sysconfig/ddos**:
+ Skrypt wymaga przy uruchomieniu podania parametru stanowiącego nazwę pliku zawierającego jego ustawienia konfiguracyjne. Przykładowy plik konfiguracyjny przedstawiamy poniżej (można go zapisać np. pod nazwą **/etc/sysconfig/ddos**):
  
  ```bash
  LOG_FILE="/tmp/ddos-detect-pmacct.log"
