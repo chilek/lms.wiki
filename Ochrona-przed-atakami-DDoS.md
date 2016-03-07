@@ -109,7 +109,7 @@ Jako element odpowiadający za kolekcjonowanie i jednoczesne agregowanie informa
  ```
  Jeśli w terminalu wyświetlają się informacje podobne do powyższych, oznacza to, że konfiguracja wykonana do tego momentu jest poprawna.
 
-## Skrypty realizujące właściwe funkcje, tj. wykrywanie nienaturalnie dużego ruchu bajtowego i pakietowego oraz maskowanego adresu IP
+## Skrypty wykrywające ataki
 
 Skrypty tutaj opisywane umożliwiają automatyzację blokady ruchu kierowanego do atakowanego IP (**ddos-detect.sh**) oraz tymczasowe zamaskowanie atakowanego adresu IP poprzez NAT adresem ze zbioru zapasowych adresów IP (**dynamic-nat.sh**).
 
