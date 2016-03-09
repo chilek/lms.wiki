@@ -14,16 +14,6 @@
 
 [Go to GIT repo](https://github.com/lmsgit/lms/)  
 
-**Install latest development version in Debian packages (build daily)**
-
-`echo "deb http://apt.ramocki.pl/ unstable/" > /etc/apt/sources.list.d/lms.list `
-
-`wget -O - -q http://apt.ramocki.pl/pub.gpg.key |apt-key add -`
-
-`apt-get update`
-
-`apt-get install lms`
-
 **Build own Debian packages**
 
 `git clone https://github.com/lmsgit/lms.git`
