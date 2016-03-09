@@ -63,7 +63,7 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [wtyczka: statystyki w oparciu o pakiet narzędziowy RRDTOOL](https://github.com/chilek/lms-plus/tree/rrdstats) - **[zrzuty ekranu](https://github.com/lmsgit/lms/wiki/RRDSTATS-zrzuty-ekranu)**
 
-[wtyczka: obsługa platformy IPTV Evio](https://github.com/chilek/lms-plus/tree/evio)
+[wtyczka: obsługa platformy IPTV Evio](https://github.com/chilek/lms-plus/tree/evio) - **[zrzuty ekranu](https//github.com/lmsgit/lms/wiki/EVIO-zrzuty-ekranu)**
 
 [dodatkowe skrypty integracyjne](https://github.com/chilek/lms-plus/tree/backend-scripts)
 
