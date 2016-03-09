@@ -1,0 +1,7 @@
+![Edycja końcówki](https://www.chilan.com/lms-plus/screenshots/gpon-dasan - edycja onu.png)
+![Informacje o OLT](https://www.chilan.com/lms-plus/screenshots/gpon-dasan - informacje o olt.png)
+![Informacje o końcówce](https://www.chilan.com/lms-plus/screenshots/gpon-dasan - informacje o onu.png)
+![Konfiguracja](https://www.chilan.com/lms-plus/screenshots/gpon-dasan - konfiguracja.png)
+![Lista końcówek](https://www.chilan.com/lms-plus/screenshots/gpon-dasan - lista onu.png)
+![Model końcówki](https://www.chilan.com/lms-plus/screenshots/gpon-dasan - model onu.png)
+![Wykryte końcówki](https://www.chilan.com/lms-plus/screenshots/gpon-dasan - wykryte onu.png)
