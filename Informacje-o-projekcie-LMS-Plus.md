@@ -49,7 +49,7 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [wtyczka: obsługa platformy IPTV Jambox](https://github.com/chilek/lms-plus/tree/jambox) - **[zrzuty ekranu](https://github.com/lmsgit/lms/wiki/JAMBOX-zrzuty-ekranu)**
 
-[wtyczka: obsługa platformy Nettelekom (w przygotowaniu)](https://github.com/chilek/lms-plus/tree/nettelekom)
+[wtyczka: obsługa platformy Nettelekom (wersja testowa)](https://github.com/chilek/lms-plus/tree/nettelekom)
 
 [kreator umów oparty o schematy promocyjne](https://github.com/chilek/lms-plus/tree/contract-promo) - **[zrzuty ekranu](https://github.com/lmsgit/lms/wiki/CONTRACT-PROMO-zrzuty-ekranu)**
 
