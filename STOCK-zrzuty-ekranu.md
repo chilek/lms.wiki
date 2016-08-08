@@ -1,0 +1,6 @@
+![Stany magazynowe](https://www.chilan.com/lms-plus/screenshots/stock - stany - magazynowe.png)
+![Magazyny](https://www.chilan.com/lms-plus/screenshots/stock - magazyny.png)
+![Nowy dokument](https://www.chilan.com/lms-plus/screenshots/stock - nowy - dokument - przyjecia.png)
+![Informacje o grupie produktów](https://www.chilan.com/lms-plus/screenshots/stock - informacje o grupie produktow.png)
+![Informacje o producencie](https://www.chilan.com/lms-plus/screenshots/stock - informacje o producencie.png)
+![Raporty](https://www.chilan.com/lms-plus/screenshots/stock - raporty.png)
