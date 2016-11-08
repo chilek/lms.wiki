@@ -2,6 +2,7 @@
 
 **Latest versions**
 
+[1.11.21.1 (LMS Plus)](https://github.com/chilek/lms-plus/archive/v1.11.21.1.tar.gz)  
 [1.11.21](https://github.com/lmsgit/lms/archive/LMS_011121.tar.gz)  
 [1.11.20.8 (LMS Plus)](https://github.com/chilek/lms-plus/archive/v1.11.20.8.tar.gz)  
 [1.11.20](https://github.com/lmsgit/lms/archive/LMS_011120.tar.gz)  
