@@ -69,7 +69,7 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [wtyczka: obsługa platformy IPTV Evio](https://github.com/chilek/lms-plus/tree/evio) - **[zrzuty ekranu](https://github.com/lmsgit/lms/wiki/EVIO-zrzuty-ekranu)**
 
-[wtyczka: eksport danych finansowych do formatu XML programu CDN Optima](https://github.com/chilek/lms-plus/tree/optima) - wymaga testów
+[wtyczka: eksport danych finansowych do formatu XML programu CDN Optima](https://github.com/chilek/lms-plus/tree/optima)
 
 [dodatkowe skrypty integracyjne](https://github.com/chilek/lms-plus/tree/backend-scripts)
 
