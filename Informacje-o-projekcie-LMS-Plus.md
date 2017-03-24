@@ -7,7 +7,7 @@ jakość obsługi.
 
 ## Dołączenie do projektu LMS Plus
 
-Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając maila na adres [biuro@chilan.com](mailto:biuro@chilan.com?subject=projekt LMS Plus) o następującej treści:
+Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając maila na adres [biuro@chilan.com](mailto:biuro@chilan.com?subject=projekt%20LMS%20Plus) o następującej treści:
  1. Dane firmy do wystawianych faktur.
  2. Adres email na który będą automatycznie wysyłane faktury.
  3. Adres email do zapisania na listę mailingową LMS Plus.
