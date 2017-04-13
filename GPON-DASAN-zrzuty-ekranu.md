@@ -4,5 +4,5 @@
 ![Informacje o końcówce](https://www.chilan.com/lms-plus/screenshots/gpon-dasan%20-%20informacje%20o%20onu.png)
 ![Konfiguracja](https://www.chilan.com/lms-plus/screenshots/gpon-dasan%20-%20konfiguracja.png)
 ![Lista końcówek](https://www.chilan.com/lms-plus/screenshots/gpon-dasan%20-%20lista%20onu.png)
-![Model końcówki](https://www.chilan.com/lms-plus/screenshots/gpon-dasan%20-%20model onu.png)
+![Model końcówki](https://www.chilan.com/lms-plus/screenshots/gpon-dasan%20-%20model%20onu.png)
 ![Wykryte końcówki](https://www.chilan.com/lms-plus/screenshots/gpon-dasan%20-%20wykryte%20onu.png)
