@@ -6,4 +6,4 @@
 ![Lista końcówek](https://www.chilan.com/lms-plus/screenshots/gpon-dasan%20-%20lista%20onu.png)
 ![Model końcówki](https://www.chilan.com/lms-plus/screenshots/gpon-dasan%20-%20model%20onu.png)
 ![Wykryte końcówki](https://www.chilan.com/lms-plus/screenshots/gpon-dasan%20-%20wykryte%20onu.png)
-![Provisioning XML](https://www.chilan.com/lms-plus/screenshosts/gpon-dasan%20-%20onu%20xml%20provisioning.png)
+![Provisioning XML](https://www.chilan.com/lms-plus/screenshots/gpon-dasan%20-%20onu%20xml%20provisioning.png)
