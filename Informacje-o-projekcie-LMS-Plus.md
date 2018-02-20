@@ -76,6 +76,8 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [wtyczka: eksport danych finansowych do formatu XML programu CDN Optima](https://github.com/chilek/lms-plus/tree/optima)
 
+[wtyczka: eksport danych finansowych do formatu EDI++ używanego przez oprogramowanie firmy InseRT](https://github.com/chilek/lms-plus/tree/edipp)
+
 [wtyczka: eksport faktur (i opcjonalnie ich obrazów) do formatu XML programu SoftLab](https://github.com/chilek/lms-plus/tree/softlab)
 
 [dodatkowe skrypty integracyjne](https://github.com/chilek/lms-plus/tree/backend-scripts)
