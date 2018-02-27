@@ -78,8 +78,7 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [wtyczka: eksport faktur (i opcjonalnie ich obrazów) do formatu XML programu SoftLab](https://github.com/chilek/lms-plus/tree/softlab)
 
-[wtyczka: eksport danych finansowych do formatu EDI++ firmy InseRT](https://github.com/chilek/lms-plus/tree/edipp) - w fazie testów
-
+[wtyczka: eksport danych finansowych do formatu EDI++ firmy InseRT](https://github.com/chilek/lms-plus/tree/edipp)
 [dodatkowe skrypty integracyjne](https://github.com/chilek/lms-plus/tree/backend-scripts)
 
 Uwaga! Dziennik/archiwum transakcji został już zintegrowany z publicznie dostępną gałęzią LMS.
