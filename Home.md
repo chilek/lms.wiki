@@ -2,11 +2,11 @@
 
 **Latest versions**
 
-[1.11.23.1 (LMS Plus)](https://github.com/chilek/lms-plus/archive/v1.11.23.1.tar.gz)  
+[1.11.23.6 (LMS Plus)](https://github.com/chilek/lms-plus/archive/v1.11.23.6.tar.gz)  
 [1.11.23](https://github.com/lmsgit/lms/archive/LMS_011123.tar.gz)  
-[1.11.22.16 (LMS Plus)](https://github.com/chilek/lms-plus/archive/v1.11.22.16.tar.gz)  
+[1.11.22.21 (LMS Plus)](https://github.com/chilek/lms-plus/archive/v1.11.22.21.tar.gz)  
 [1.11.22](https://github.com/lmsgit/lms/archive/LMS_011122.tar.gz)  
-[1.11.21.28 (LMS Plus)](https://github.com/chilek/lms-plus/archive/v1.11.21.28.tar.gz)  
+[1.11.21.33 (LMS Plus)](https://github.com/chilek/lms-plus/archive/v1.11.21.33.tar.gz)  
 [1.11.21](https://github.com/lmsgit/lms/archive/LMS_011121.tar.gz)  
 [1.11.20.20 (LMS Plus)](https://github.com/chilek/lms-plus/archive/v1.11.20.20.tar.gz)  
 [1.11.20](https://github.com/lmsgit/lms/archive/LMS_011120.tar.gz)  
