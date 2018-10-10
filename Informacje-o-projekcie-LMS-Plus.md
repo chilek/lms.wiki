@@ -56,6 +56,8 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [wtyczka: obsługa platformy VoIP Hiperus C5](https://github.com/chilek/lms-plus/tree/hiperus)
 
+[wtyczka: obsługa platformy VoIP Adescom](https://github.com/chilek/lms-plus/tree/adescom)
+
 [wtyczka: obsługa platformy IPTV Jambox](https://github.com/chilek/lms-plus/tree/jambox) - **[zrzuty ekranu](https://github.com/lmsgit/lms/wiki/JAMBOX-zrzuty-ekranu)**
 
 [wtyczka: obsługa platformy Nettelekom](https://github.com/chilek/lms-plus/tree/nettelekom)
