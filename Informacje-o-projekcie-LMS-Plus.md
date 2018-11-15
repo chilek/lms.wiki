@@ -40,11 +40,11 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [gałąź główna (klon publicznie dostępnej gałęzi master)](https://github.com/chilek/lms-plus/tree/master)
 
-[gałąź stabilna](https://github.com/chilek/lms-plus/tree/stable) (ostatnia wersja **1.11.23.5**)
+[gałąź stabilna](https://github.com/chilek/lms-plus/tree/stable) (ostatnia wersja **1.11.23.11**)
 
-[poprzednia gałąź stabilna](https://github.com/chilek/lms-plus/tree/stable-1.11.22) (ostatnia wersja **1.11.22.20**)
+[poprzednia gałąź stabilna](https://github.com/chilek/lms-plus/tree/stable-1.11.22) (ostatnia wersja **1.11.22.26**)
 
-[przestarzała gałąź stabilna](https://github.com/chilek/lms-plus/tree/stable-1.11.21) (ostatnia wersja **1.11.21.32**)
+[przestarzała gałąź stabilna](https://github.com/chilek/lms-plus/tree/stable-1.11.21) (ostatnia wersja **1.11.21.37**)
 
 [przestarzała gałąź stabilna](https://github.com/chilek/lms-plus/tree/stable-1.11.20) (ostatnia wersja **1.11.20.20**)
 
