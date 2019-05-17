@@ -68,7 +68,9 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [raporty WWPE do UKE](https://github.com/chilek/lms-plus/tree/uke)
 
-[wtyczka: obsługa magazynu](https://github.com/chilek/lms-plus/tree/stock) - **[zrzuty ekranu](https://github.com/lmsgit/lms/wiki/STOCK-zrzuty-ekranu)**
+[wtyczka: obsługa magazynu (stara edycja)](https://github.com/chilek/lms-plus/tree/stock) - **[zrzuty ekranu](https://github.com/lmsgit/lms/wiki/STOCK-zrzuty-ekranu)**
+
+[wtyczka: obsługa magazynu (nowa edycja)](https://github.com/chilek/lms-plus/tree/warehouse)
 
 [wtyczka: integracja z systemem PLICBD2](https://github.com/chilek/lms-plus/tree/plicbd) - **[zrzuty ekranu](https://github.com/lmsgit/lms/wiki/PLICBD-zrzuty-ekranu)**
 
