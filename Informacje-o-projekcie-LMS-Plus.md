@@ -88,7 +88,7 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [wtyczka: eksport danych finansowych do formatu EDI++ firmy InseRT](https://github.com/chilek/lms-plus/tree/edipp)
 
-[wtyczka: eksport danych finansowych do formatu Magik firmy Asseco - używany przez program _Fakir_](https://github.com/chilek/lms-plus/tree/fakir)
+[wtyczka: eksport danych finansowych do formatu Magik programu WAPRO Faktur](https://github.com/chilek/lms-plus/tree/fakir)
 
 [dodatkowe skrypty integracyjne](https://github.com/chilek/lms-plus/tree/backend-scripts)
 
