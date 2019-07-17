@@ -90,6 +90,8 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [wtyczka: eksport danych finansowych do formatu Magik programu WAPRO Fakir](https://github.com/chilek/lms-plus/tree/fakir)
 
+[wtyczka: eksport danych finansowych do formatu Sage Symfonia FK](https://github.com/chilek/lms-plus/tree/symfonia)
+
 [dodatkowe skrypty integracyjne](https://github.com/chilek/lms-plus/tree/backend-scripts)
 
 Uwaga! Dziennik/archiwum transakcji został już zintegrowany z publicznie dostępną gałęzią LMS.
