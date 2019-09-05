@@ -94,6 +94,8 @@ Zapraszamy do dołączenia do projektu LMS Plus - można to zrobić wysyłając 
 
 [dodatkowe skrypty integracyjne](https://github.com/chilek/lms-plus/tree/backend-scripts)
 
+[wtyczka: zarządzanie licencjami GData klientów](https://github.com/chilek/lms-plus/tree/gdata)
+
 Uwaga! Dziennik/archiwum transakcji został już zintegrowany z publicznie dostępną gałęzią LMS.
 
 ## Warunki uczestnictwa w projekcie LMS Plus
