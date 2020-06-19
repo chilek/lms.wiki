@@ -1,4 +1,4 @@
-# [Informacje o projekcie LMS Plus](https://github.com/lmsgit/lms/wiki/Informacje-o-projekcie-LMS-Plus)
+# [Informacje o projekcie LMS Plus](https://lms-plus.org)
 
 **Latest versions**
 
